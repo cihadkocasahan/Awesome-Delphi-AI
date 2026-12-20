@@ -124,6 +124,7 @@ This directory focuses on modernizing the **development experience (DevEx) and e
 - **[Ollama-Delphi-Gui](https://github.com/nextosai/Ollama-Delphi-Gui)** (`★ 10` · `2024-07`) — A Delphi GUI client for interacting with local Ollama models, providing a straightforward interface for LLM chat and inference. Useful for Delphi developers looking to integrate or test local AI models within native Windows applications. [`#ollama`](https://github.com/topics/ollama) [`#vcl`](https://github.com/topics/vcl) [`#llm`](https://github.com/topics/llm)
 - **[Gemini4Delphi](https://github.com/dnspsv/Gemini4Delphi)** (`★ 4` · `2024-05`) — Class developed for communication between Delphi applications with Gemini Google AI [`#pascal`](https://github.com/topics/pascal)
 - **[Delphi-Ollama](https://github.com/edwinyzh/Delphi-Ollama)** (`★ 7` · `2024-04`) — A lightweight Delphi library providing direct API client integration for local LLM execution via Ollama. It enables Delphi developers to easily interact with and query models hosted on a local Ollama instance. [`#ollama`](https://github.com/topics/ollama) [`#delphi`](https://github.com/topics/delphi) [`#local-llms`](https://github.com/topics/local-llms) [`#api-client`](https://github.com/topics/api-client)
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
