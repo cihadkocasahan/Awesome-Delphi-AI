@@ -35,3 +35,4 @@ credentials.json
 Master-Credentials.env
 
 automation/
+.github/workflows/committer-guard.yml
