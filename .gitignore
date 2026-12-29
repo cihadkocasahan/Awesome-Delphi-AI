@@ -33,3 +33,6 @@ venv/
 *.pem
 credentials.json
 Master-Credentials.env
+
+# Private automation (local only, scrubbed from history)
+automation/
